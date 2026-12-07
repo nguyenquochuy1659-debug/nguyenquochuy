@@ -1,0 +1,66 @@
+<source src="media/podcast_an.mp3" type="audio/mpeg">
+          Trình duyệt của bạn không hỗ trợ thẻ âm thanh.
+        </audio>
+      </div>
+    </section>
+
+    <!-- 5. Hộp thư liên hệ & Đóng góp ý kiến -->
+    <section class="box_an05" id="lien-he">
+      <h2>5. Hộp thư liên hệ &amp; Đóng góp ý kiến</h2>
+
+      <form action="#" method="post" enctype="multipart/form-data" class="contact-form">
+        <fieldset>
+          <legend>Để lại lời nhắn cho An</legend>
+
+          <div class="form-group">
+            <label for="fullname">Họ và tên người gửi:</label>
+            <input type="text" id="fullname" name="fullname" placeholder="Nhập họ và tên...">
+          </div>
+
+          <div class="form-group">
+            <label for="pin">Mã số bảo vệ (PIN):</label>
+            <input type="password" id="pin" name="pin" maxlength="6" placeholder="Nhập mã 4 số...">
+          </div>
+
+          <div class="form-row">
+            <div class="form-group inline-group">
+              <label for="send-date">Ngày gửi:</label>
+              <input type="date" id="send-date" name="send_date">
+            </div>
+
+            <div class="form-group inline-group">
+              <label for="age">Độ tuổi:</label>
+              <input type="number" id="age" name="age" min="1" max="100" value="18">
+            </div>
+          </div>
+
+          <div class="form-group">
+            <span class="group-label">Mối quan hệ với An:</span>
+            <div class="option-group">
+              <label><input type="radio" name="relationship" value="ban-cung-lop" checked> Bạn cùng lớp</label>
+              <label><input type="radio" name="relationship" value="thay-co"> Thầy/Cô giáo</label>
+              <label><input type="radio" name="relationship" value="khac"> Khác</label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <span class="group-label">Chủ đề muốn trao đổi:</span>
+            <div class="option-group">
+              <label><input type="checkbox" name="topics" value="lap-trinh" checked> Học tập Tin học / Lập trình</label>
+              <label><input type="checkbox" name="topics" value="the-thao" checked> Hoạt động thể thao</label>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="grade">Bạn thuộc khối lớp nào:</label>
+            <select id="grade" name="grade">
+              <option value="khoi-12" selected>Học sinh Khối 12</option>
+              <option value="khoi-11">Học sinh Khối 11</option>
+              <option value="khoi-10">Học sinh Khối 10</option>
+              <option value="khac">Khác</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="attachment">Đính kèm tài liệu (nếu có):</label>
+            <input type="file" id="attachment" name="attachment">
